@@ -1,0 +1,11 @@
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+matplotlib==3.9.2
+tqdm==4.66.6
+pyro-ppl==1.9.1
+pydantic==2.10.1
+scikit-learn==1.6.1
+lightning==2.5.0.post0
+tensorboard==2.19.0
+gpytorch==1.14

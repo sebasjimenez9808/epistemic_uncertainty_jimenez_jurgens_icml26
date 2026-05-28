@@ -1,0 +1,29 @@
+# Experiment outputs and logs (created at runtime)
+experiments_results/
+models_checkpoints/
+models_logs/
+outputs/
+lightning_logs/
+
+# External (large) data — supply locally, do not commit
+external_data/*.csv
+
+# Generated figures (created by presentation_plots.py)
+*.png
+*.pdf
+
+# Training stdout logs from the bash scripts
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.env
+.conda/
+.DS_Store
